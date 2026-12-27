@@ -5,13 +5,6 @@
     <link>https://www.daily-sun.com/</link>
     <description>Daily Sun Todays News</description>
     <item>
-      <title>Two held with Tk 2.41cr gold at Dhaka airport</title>
-      <link>https://www.daily-sun.com/bangladesh/915738/uae-president-israeli-pm-discuss-ties-in-phone-call</link>
-      <description>They arrived from Dubai on a Flydubai flight around 8:30pm</description>
-      <pubDate>Sun, 20 Dec 2026 07:14:04 +0000</pubDate>
-      <enclosure url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/20/medium/Untitled-1-6b2756fc14865.jpg" type="image/jpeg" />
-    </item>
-    <item>
       <title>RAJUK plans Tk12,000cr integrated township in Jhilmil</title>
       <link>https://www.daily-sun.com/bangladesh/915737/rajuk-plans-tk12-000cr-integrated-township-in-jhilmil</link>
       <description>Project to include affordable flats for low- and middle-income groups alongside commercial, recreational facilities</description>
@@ -3467,6 +3460,13 @@
       <link>https://daily-sun.com/politics/916776/sheikh-hasina-s-return-remains-uncertain-despite-five-different-dates</link>
       <description />
       <pubDate>Sat, 26 Dec 2026 23:07:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Top Hamas official among 11 killed in Israeli strikes on Gaza</title>
+      <link>https://www.daily-sun.com/world/916881/top-hamas-official-among-11-killed-in-israeli-strikes-on-gaza</link>
+      <description>Israeli forces eliminated a senior official in Hamas's military wing in central Gaza City Saturday, the army said, while emergency</description>
+      <pubDate>Sun, 27 Dec 2026 02:30:41 +0000</pubDate>
+      <enclosure url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/27/medium/Top-Hamas-official-among-11-killed-in-Israeli-strikes-on-Gaza-6b304dbb58b24.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
